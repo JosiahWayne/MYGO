@@ -1,0 +1,37 @@
+model_name: "runwayml/stable-diffusion-v1-5"
+controlnet_name: "lllyasviel/sd-controlnet-depth"
+resolution: 512
+dtype: fp16
+
+train:
+  batch_size: 8
+  lr: 5e-5
+  steps: 40000
+  gradient_accumulation: 1
+  log_every: 100
+  save_every: 2000
+  output_dir: "outputs/baseline"
+data:
+  captions_jsonl: "data/captions.jsonl"
+  images_root: "data"
+  cond_dir: "data/cond/baseline"
+loss:
+  lam_geo: 0.0
+  lam_ob: 0.0
+eval:
+  every: 250
+  num_samples: 256
+  steps: 10
+  guidance: 7.5
+  batch_size: 4
+fid:
+  every: 1000
+  num_samples: 1000
+  steps: 10
+  guidance: 7.5
+  batch_size: 32
+wandb:
+  enable: true
+  project: occl-depth-diffusion
+  name: baseline
+  mode: online

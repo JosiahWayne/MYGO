@@ -1,0 +1,42 @@
+model_name: "runwayml/stable-diffusion-v1-5"
+controlnet_name: "lllyasviel/sd-controlnet-depth"
+resolution: 512
+
+train:
+  batch_size: 8
+  lr: 5e-5
+  steps: 20000
+  gradient_accumulation: 1
+  mixed_precision: "fp16"
+  log_every: 100
+  save_every: 2000
+  output_dir: "outputs/ordinal_ob_geo"
+
+eval:
+  every: 250
+  num_samples: 256
+  steps: 10
+  guidance: 7.5
+  batch_size: 4
+
+data:
+  captions_jsonl: "data/captions.jsonl"
+  images_root: "data"
+  cond_dir: "data/cond/ordinal_ob_geo"
+
+loss:
+  lam_geo: 0.5
+  lam_ob: 0.5
+
+fid:
+  every: 1000
+  num_samples: 1000
+  steps: 10
+  guidance: 7.5
+  batch_size: 32
+
+wandb:
+  enable: true
+  project: occl-depth-diffusion
+  name: ordinal-baseline-geo
+  mode: online

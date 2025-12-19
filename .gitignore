@@ -1,0 +1,5 @@
+data/
+outputs/
+weight/
+wandb/
+.DS_Store
