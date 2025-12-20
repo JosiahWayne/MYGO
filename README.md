@@ -6,7 +6,7 @@
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.0%2B-ee4c2c.svg)](https://pytorch.org/)
 <!-- [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0) -->
 <!-- [![Arxiv](https://img.shields.io/badge/arXiv-2501.XXXXX-b31b1b.svg)](https://arxiv.org/) -->
-[**Yanhao Li**](https://josiahwayne.github.io/)<sup></sup> · [**Zhuoyan Yu**](https://github.com/)<sup></sup>
+[**Yanhao Li**](https://josiahwayne.github.io/)<sup></sup> · [**Zhuoyan Yu**](https://github.com/J1mmYu)<sup></sup>
 </div>
 
 This repository contains the official implementation code for **MYGO** (*Multi-laYer Geometry Occlusion ControlNet*), a depth-conditioned ControlNet variant designed for geometry-aware image generation.
